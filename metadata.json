@@ -1,0 +1,6 @@
+{
+  "name": "Mobilidade Urbana — Tempo no Trânsito",
+  "description": "Assista ao vídeo sobre mobilidade urbana, calcule seu tempo anual no trânsito, responda à pesquisa rápida e baixe o guia completo em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

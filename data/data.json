@@ -1,0 +1,39 @@
+{
+  "site": {
+    "brand": "Mobilidade Urbana",
+    "title": "Mobilidade Urbana: Tempo no Trânsito",
+    "subtitle": "Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF.",
+    "copyright": "© 2026 Projeto Mobilidade Urbana"
+  },
+  "navigation": [
+    { "href": "#sec-video", "label": "Vídeo" },
+    { "href": "#sec-pesquisa", "label": "Pesquisa" },
+    { "href": "#sec-guia", "label": "Guia PDF" }
+  ],
+  "infographic": {
+    "altText": "Infográfico de deslocamentos urbanos sustentáveis: 42% ciclovias com zero emissão, 38% transporte coletivo reduzindo congestionamento e 20% deslocamento a pé em calçadas acessíveis."
+  },
+  "video": {
+    "sectionTitle": "1. Vídeo: Mobilidade Urbana",
+    "embedUrl": "https://www.canva.com/design/DAHcmc0vFUc/6fiTzfsjcWJt9AFYMMgebg/watch?embed",
+    "iframeTitle": "Vídeo: Mobilidade Urbana",
+    "audiodescricao": "Apresentação visual sobre o impacto do tempo gasto no trânsito urbano, comparando deslocamentos individuais em carros com alternativas coletivas e ativas como corredores de ônibus e ciclovias.",
+    "transcricao": "Quanto tempo da sua semana é consumido pelo trânsito? Repensar o transporte urbano com prioridade ao transporte coletivo, ciclovias seguras e calçadas acessíveis devolve horas de vida e reduz congestionamentos."
+  },
+  "survey": {
+    "sectionTitle": "2. Gostou do vídeo?",
+    "embedUrl": "https://docs.google.com/forms/d/e/1FAIpQLSecmXyALKcnMqV8XyHye6I9Ln1LhCalQi-X08awBEgA_pQmKA/viewform?embedded=true",
+    "directUrl": "https://docs.google.com/forms/d/e/1FAIpQLSecmXyALKcnMqV8XyHye6I9Ln1LhCalQi-X08awBEgA_pQmKA/viewform",
+    "iframeTitle": "Pesquisa sobre o vídeo"
+  },
+  "pdfGuide": {
+    "label": "Abrir Guia de Mobilidade (PDF)",
+    "url": "https://siegash.github.io/projeto-mobilidade/pdf/guia-mobilidade.pdf"
+  },
+  "lgpd": {
+    "title": "Respeitamos sua privacidade.",
+    "description": "Utilizamos cookies apenas para melhorar sua experiência. Nenhum dado sensível é coletado.",
+    "rejectLabel": "Rejeitar",
+    "acceptLabel": "Aceitar"
+  }
+}

@@ -1,0 +1,252 @@
+<!doctype html>
+<!-- WCAG 3.1.1: Idioma principal declarado para pronúncia correta em leitores de tela -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- WCAG 2.4.2: Título único, claro e descritivo (<= 60 caracteres) -->
+    <title>Mobilidade Urbana: Vídeo, Pesquisa e Guia PDF</title>
+    <meta
+      name="description"
+      content="Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF."
+    />
+    <meta property="og:title" content="Mobilidade Urbana: Vídeo, Pesquisa e Guia PDF" />
+    <meta
+      property="og:description"
+      content="Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://siegash.github.io/projeto-mobilidade/" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- WCAG 2.4.1: Skip link funcional -->
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+    <div id="anuncio" class="sr-only" aria-live="polite"></div>
+
+    <!-- Barra de acessibilidade (Fonte, Modo Escuro, Alto Contraste, Espaçamento, Links, Animações e Libras) -->
+    <aside class="a11y-bar" aria-label="Ferramentas de acessibilidade">
+      <button type="button" id="btnFontDown" aria-label="Diminuir fonte">A-</button>
+      <button type="button" id="btnFontReset" aria-label="Fonte padrão">Padrão</button>
+      <button type="button" id="btnFontUp" aria-label="Aumentar fonte">A+</button>
+      <button type="button" id="btnDark" aria-pressed="false">Modo Escuro</button>
+      <button type="button" id="btnContrast" aria-pressed="false">Alto Contraste</button>
+      <button type="button" id="btnSpacing" aria-pressed="false">Espaçamento</button>
+      <button type="button" id="btnLinks" aria-pressed="false">Destacar Links</button>
+      <button type="button" id="btnMotion" aria-pressed="false">Reduzir Animações</button>
+      <button type="button" id="btnLibras" aria-pressed="false">Libras</button>
+      <button type="button" id="btnResetA11y" class="hidden">Restaurar</button>
+    </aside>
+    <div id="statusVisual" class="a11y-status" role="status" aria-live="polite"></div>
+
+    <div class="container">
+      <!-- WCAG 1.3.1: Landmarks semânticos (<header>, <nav>, <main>, <footer>) -->
+      <header>
+        <strong id="siteBrand">Mobilidade Urbana</strong>
+        <nav aria-label="Navegação principal">
+          <ul id="navList">
+            <li><a href="#sec-video">Vídeo</a></li>
+            <li><a href="#sec-pesquisa">Pesquisa</a></li>
+            <li><a href="#sec-guia">Guia PDF</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main id="conteudo-principal" tabindex="-1">
+        <!-- WCAG 1.3.1: Único <h1> da página e linguagem clara (WCAG 3.1) -->
+        <h1 id="siteTitle">Mobilidade Urbana: Tempo no Trânsito</h1>
+        <p id="siteSub" class="sub">
+          Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF.
+        </p>
+
+        <!-- WCAG 1.1.1: Imagem decorativa usa alt="" (vazio) para não gerar ruído -->
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20400%2018'%3E%3Cline%20x1%3D'10'%20y1%3D'9'%20x2%3D'175'%20y2%3D'9'%20stroke%3D'%230284c7'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'200'%20cy%3D'9'%20r%3D'5'%20fill%3D'%230f766e'%2F%3E%3Cline%20x1%3D'225'%20y1%3D'9'%20x2%3D'390'%20y2%3D'9'%20stroke%3D'%230284c7'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%2F%3E%3C%2Fsvg%3E"
+          alt=""
+          class="img-div"
+        />
+
+        <section id="sec-video" aria-labelledby="t-vid">
+          <h2 id="t-vid">1. Vídeo: Mobilidade Urbana</h2>
+          <!-- WCAG 1.1.1: Imagem informativa com alt descrevendo os dados completos -->
+          <img
+            id="infograficoImg"
+            src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20600%20220'%3E%3Crect%20width%3D'600'%20height%3D'220'%20rx%3D'14'%20fill%3D'%23e0f2fe'%2F%3E%3Ctext%20x%3D'300'%20y%3D'34'%20text-anchor%3D'middle'%20font-family%3D'Segoe%20UI%2Csans-serif'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%230c4a6e'%3EDeslocamentos%20Urbanos%20Sustentaveis%20(Exemplo)%3C%2Ftext%3E%3Crect%20x%3D'60'%20y%3D'65'%20width%3D'140'%20height%3D'110'%20rx%3D'10'%20fill%3D'%230284c7'%2F%3E%3Ctext%20x%3D'130'%20y%3D'110'%20text-anchor%3D'middle'%20font-size%3D'32'%3E%F0%9F%9A%B2%3C%2Ftext%3E%3Ctext%20x%3D'130'%20y%3D'140'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'14'%20font-weight%3D'bold'%20fill%3D'%23fff'%3ECiclovias%3A%2042%25%3C%2Ftext%3E%3Ctext%20x%3D'130'%20y%3D'160'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'11'%20fill%3D'%23e0f2fe'%3EZero%20emissao%3C%2Ftext%3E%3Crect%20x%3D'230'%20y%3D'65'%20width%3D'140'%20height%3D'110'%20rx%3D'10'%20fill%3D'%230f766e'%2F%3E%3Ctext%20x%3D'300'%20y%3D'110'%20text-anchor%3D'middle'%20font-size%3D'32'%3E%F0%9F%9A%8C%3C%2Ftext%3E%3Ctext%20x%3D'300'%20y%3D'140'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'14'%20font-weight%3D'bold'%20fill%3D'%23fff'%3EColetivo%3A%2038%25%3C%2Ftext%3E%3Ctext%20x%3D'300'%20y%3D'160'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'11'%20fill%3D'%23ccfbf1'%3EMenos%20congestionamento%3C%2Ftext%3E%3Crect%20x%3D'400'%20y%3D'65'%20width%3D'140'%20height%3D'110'%20rx%3D'10'%20fill%3D'%23047857'%2F%3E%3Ctext%20x%3D'470'%20y%3D'110'%20text-anchor%3D'middle'%20font-size%3D'32'%3E%F0%9F%9A%B6%3C%2Ftext%3E%3Ctext%20x%3D'470'%20y%3D'140'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'14'%20font-weight%3D'bold'%20fill%3D'%23fff'%3EA%20pe%3A%2020%25%3C%2Ftext%3E%3Ctext%20x%3D'470'%20y%3D'160'%20text-anchor%3D'middle'%20font-family%3D'sans-serif'%20font-size%3D'11'%20fill%3D'%23d1fae5'%3ECalcadas%20acessiveis%3C%2Ftext%3E%3C%2Fsvg%3E"
+            class="img-info"
+            alt="Infográfico de deslocamentos urbanos sustentáveis: 42% ciclovias com zero emissão, 38% transporte coletivo reduzindo congestionamento e 20% deslocamento a pé em calçadas acessíveis."
+          />
+
+          <!-- WCAG 4.1.2 / 1.4.10: Iframe responsivo com title descritivo -->
+          <div class="video-wrap">
+            <iframe
+              id="videoFrame"
+              loading="lazy"
+              src="https://www.canva.com/design/DAHcmc0vFUc/6fiTzfsjcWJt9AFYMMgebg/watch?embed"
+              title="Vídeo: Mobilidade Urbana"
+              allowfullscreen
+              allow="fullscreen"
+            ></iframe>
+          </div>
+
+          <!-- WCAG 1.2.1 / 1.2.3: Audiodescrição e Transcrição acessíveis -->
+          <div class="media-tools">
+            <button
+              type="button"
+              id="btnAudio"
+              class="btn-sec"
+              aria-expanded="false"
+              aria-controls="boxAudio"
+            >
+              Audiodescrição
+            </button>
+            <button
+              type="button"
+              id="btnTrans"
+              class="btn-sec"
+              aria-expanded="false"
+              aria-controls="boxTrans"
+            >
+              Transcrição do Vídeo
+            </button>
+          </div>
+          <div id="boxAudio" class="box-apoio">
+            <strong>Audiodescrição:</strong>
+            <span id="audioTexto">
+              Apresentação visual sobre o impacto do tempo gasto no trânsito urbano, comparando
+              deslocamentos individuais em carros com alternativas coletivas e ativas como
+              corredores de ônibus e ciclovias.
+            </span>
+          </div>
+          <div id="boxTrans" class="box-apoio">
+            <strong>Transcrição:</strong>
+            <span id="transTexto">
+              &ldquo;Quanto tempo da sua semana é consumido pelo trânsito? Repensar o transporte
+              urbano com prioridade ao transporte coletivo, ciclovias seguras e calçadas acessíveis
+              devolve horas de vida e reduz congestionamentos.&rdquo;
+            </span>
+          </div>
+        </section>
+
+        <!-- Pesquisa real do Google Forms -->
+        <section id="sec-pesquisa" class="form-section" aria-labelledby="t-pesquisa">
+          <div class="form-header">
+            <h2 id="t-pesquisa" style="margin: 0">2. Gostou do vídeo?</h2>
+            <a
+              id="formsExtLink"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSecmXyALKcnMqV8XyHye6I9Ln1LhCalQi-X08awBEgA_pQmKA/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="form-ext-link"
+            >
+              Abrir formulário em nova aba
+              <span class="sr-only"> (abre em nova aba)</span>
+            </a>
+          </div>
+          <div class="form-iframe-wrapper">
+            <iframe
+              id="formsFrame"
+              src="https://docs.google.com/forms/d/e/1FAIpQLSecmXyALKcnMqV8XyHye6I9Ln1LhCalQi-X08awBEgA_pQmKA/viewform?embedded=true"
+              title="Pesquisa sobre o vídeo"
+            >
+              Carregando...
+            </iframe>
+          </div>
+        </section>
+
+        <!-- WCAG 2.4.4: Link descritivo com aviso de nova aba para leitor de tela -->
+        <section id="sec-guia" aria-label="Material em PDF">
+          <a
+            id="pdfGuideLink"
+            href="https://siegash.github.io/projeto-mobilidade/pdf/guia-mobilidade.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-pri"
+          >
+            <span id="pdfGuideLabel">Abrir Guia de Mobilidade (PDF)</span>
+            <span class="sr-only"> (abre em nova aba)</span>
+          </a>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          <span id="footerCopy">&copy; 2026 Projeto Mobilidade Urbana</span>
+          &middot;
+          <button type="button" id="openPrivacyPolicy" class="footer-link-btn">
+            Política de Privacidade
+          </button>
+          &middot;
+          <button type="button" id="openCookiePrefs" class="footer-link-btn">
+            Preferências de Cookies (LGPD)
+          </button>
+        </p>
+        <p class="footer-deaf-note">
+          Atendimento acessível via texto/e-mail para pessoas surdas (sem chamadas de voz).
+        </p>
+      </footer>
+    </div>
+
+    <!-- Modal Política de Privacidade (LGPD) -->
+    <div
+      id="privacyModal"
+      class="privacy-modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="privTitle"
+    >
+      <div class="privacy-modal">
+        <div class="privacy-modal-head">
+          <h2 id="privTitle" style="margin: 0">Política de Privacidade</h2>
+          <button type="button" id="closePrivacyPolicy" class="btn-sec" aria-label="Fechar Política de Privacidade">
+            Fechar
+          </button>
+        </div>
+        <p>Última atualização: 1 de dezembro de 2026</p>
+        <p>
+          Esta Política descreve como o projeto <strong>Mobilidade Urbana</strong> trata as
+          informações dos visitantes, em conformidade com a <strong>LGPD (Lei nº 13.709/2018)</strong>.
+        </p>
+        <h3>1. Dados coletados</h3>
+        <ul>
+          <li>Resposta ao formulário &ldquo;Gostou do vídeo?&rdquo; (Sim/Não), via Google Forms.</li>
+          <li>Cookies analíticos opcionais, apenas se você aceitar no banner.</li>
+        </ul>
+        <p><strong>Não coletamos</strong> dados sensíveis.</p>
+        <h3>2. Base legal</h3>
+        <ul>
+          <li>Consentimento (art. 7º, I) para cookies e formulário.</li>
+          <li>Legítimo interesse (art. 7º, IX) para segurança.</li>
+        </ul>
+        <h3>3. Compartilhamento</h3>
+        <p>Serviços de terceiros: Canva (vídeo), Google Forms (formulário) e VLibras (quando ativado).</p>
+        <h3>4. Seus direitos (art. 18) e DPO</h3>
+        <p>
+          Acesso, correção, eliminação e revogação do consentimento via atendimento escrito (sem
+          ligação telefônica). Encarregado (DPO): Cristiano Almeida &mdash; privacidade@exemplo.com.
+        </p>
+      </div>
+    </div>
+
+    <!-- Diálogo LGPD acessível com Rejeitar e Aceitar funcionais -->
+    <div
+      id="cookieIdeal"
+      class="cookie-dlg hidden"
+      role="dialog"
+      aria-labelledby="cTit"
+      aria-describedby="cDesc"
+    >
+      <p id="cTit"><strong id="cTitText">Respeitamos sua privacidade.</strong></p>
+      <p id="cDesc" class="cookie-desc">
+        Utilizamos cookies apenas para melhorar sua experiência. Nenhum dado sensível é coletado.
+      </p>
+      <div class="cookie-btns">
+        <button type="button" id="btnCookieRej" class="btn-rej">Rejeitar</button>
+        <button type="button" id="btnCookieAce" class="btn-pri" style="padding: 9px">
+          Aceitar
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
